@@ -9630,7 +9630,7 @@ Issuer: AWS.
 <div align="center">
 
 <p align="center">
-<a href="https://mckinsey.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-ui/credential-44.still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme-ui/credential-44.dark.svg"><img src="assets/readme-ui/credential-44.light.svg" width="960" alt="McKinsey Forward Program · McKinsey"></picture></a>
+<a href="https://www.mckinsey.org/our-programs/forward/overview"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-ui/credential-44.still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme-ui/credential-44.dark.svg"><img src="assets/readme-ui/credential-44.light.svg" width="960" alt="McKinsey Forward Program · McKinsey"></picture></a>
 </p>
 
 </div>

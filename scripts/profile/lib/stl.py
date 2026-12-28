@@ -26,7 +26,7 @@ def _cross(a, b):
 
 def _unit(v):
     length = math.sqrt(v[0] * v[0] + v[1] * v[1] + v[2] * v[2])
-    if length == 0.0:
+    if not math.isfinite(length) or length <= 0.0:
         return None
     return (v[0] / length, v[1] / length, v[2] / length)
 
