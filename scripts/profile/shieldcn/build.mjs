@@ -13,6 +13,7 @@ await build({
   entryPoints: [resolve(here, "src", "entry.ts")],
   outfile: resolve(here, "dist", "shieldcn-render.mjs"),
   bundle: true,
+  external: ['satori'],
   platform: "node",
   format: "esm",
   target: "node20",

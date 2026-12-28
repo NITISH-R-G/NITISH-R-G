@@ -58,6 +58,8 @@ def main() -> int:
     if missing:
         print("local images missing: %s" % ", ".join(missing), file=sys.stderr)
         return 1
+    # The public profile prefixes IDs and does not resolve bare hash links like the repo viewer.
+    result.readme = re.sub(r'href="#([a-z][a-z0-9-]*)"', r'href="#user-content-\1"', result.readme)
     stale = write_build(result, REPO)
     size = len(result.readme.encode("utf-8"))
     references = set(ATTRIBUTE_PATH.findall(result.readme))
