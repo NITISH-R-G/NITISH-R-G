@@ -162,7 +162,7 @@ def validate(svg: str, source: Path) -> None:
 
 def write(svg: str, destination: Path) -> None:
     destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(svg, encoding="utf-8", newline="\n")
+    destination.write_text("\n".join(line.rstrip() for line in svg.split("\n")), encoding="utf-8", newline="\n")
 
 
 def prune(written: set[Path]) -> list[Path]:

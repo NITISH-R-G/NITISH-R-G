@@ -46,12 +46,24 @@ jobs:
           }
           retry python -m pip install --only-binary=:all: --require-hashes -r scripts/profile/linux.lock
           retry npm --prefix scripts/profile/shieldcn ci --ignore-scripts --no-fund --no-audit
-      - name: Check public activity with repository token
+      - name: Refresh and validate in staging
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python scripts/profile/fetch_data.py
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        run: python scripts/profile/refresh.py
+      - name: Save provider report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: public-snapshot
-          path: assets/profile/data/*.json
-          retention-days: 1
+          name: providers-${{ github.run_attempt }}
+          path: .refresh/health.json
+          include-hidden-files: true
+          retention-days: 14
+          if-no-files-found: warn
+      - name: Verify fresh collection, deterministic rendering and recovery
+        run: |
+          jq -e '.providers.github.availability == "fresh" and .providers.github.calendar_total >= 5395 and .providers.github.restricted_aggregate == 219 and .validation == "passed"' .refresh/health.json
+          python scripts/profile/refresh.py --offline --force --check
+          jq -e '.changed == []' .refresh/check.json
+          python scripts/profile/workflow.py
+          python tests/test_refresh.py
+          python scripts/profile/check_typography.py

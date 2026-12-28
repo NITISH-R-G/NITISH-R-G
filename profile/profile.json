@@ -1,0 +1,2419 @@
+{
+  "schema": "readme-ui/profile@1",
+  "theme": "monochrome",
+  "asset_dir": "assets/readme-ui",
+  "privacy": {
+    "rules": [
+      {
+        "name": "mailto link",
+        "pattern": "mailto:"
+      },
+      {
+        "name": "phone-like number",
+        "pattern": "\\+\\d{1,3}[ -]?\\d{6,}|\\b\\d{10,}\\b"
+      },
+      {
+        "name": "date of birth",
+        "pattern": "\\b\\d{2}[-./ ]?\\d{2}[-./ ]?(?:19|20)\\d{2}\\b"
+      },
+      {
+        "name": "LinkedIn profile URL",
+        "pattern": "(?i)linkedin\\.com/in/"
+      }
+    ]
+  },
+  "data": {
+    "UPDATED": {
+      "file": "assets/profile/data/activity.json",
+      "path": "lastYear.lastDay"
+    },
+    "TOTAL": {
+      "file": "assets/profile/data/activity.json",
+      "path": "lastYear.totalContributions",
+      "format": "thousands"
+    },
+    "weeks": {
+      "file": "assets/profile/data/activity.json",
+      "path": "lastYear.weeks"
+    },
+    "languages": {
+      "file": "assets/profile/data/languages.json",
+      "path": "top",
+      "limit": 6,
+      "fields": [
+        "name",
+        "share"
+      ]
+    },
+    "auric": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.auric"
+    },
+    "code": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.code"
+    },
+    "commits30": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.commits30"
+    },
+    "created": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.created"
+    },
+    "creator": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.creator"
+    },
+    "crew": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.crew"
+    },
+    "gdin": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.gdin"
+    },
+    "intro": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.intro"
+    },
+    "orgs": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.orgs"
+    },
+    "project0": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.project0"
+    },
+    "project1": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.project1"
+    },
+    "project2": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.project2"
+    },
+    "project3": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.project3"
+    },
+    "project4": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.project4"
+    },
+    "project5": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.project5"
+    },
+    "project6": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.project6"
+    },
+    "pushed": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.pushed"
+    },
+    "restricted": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.restricted"
+    },
+    "siet": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.siet"
+    },
+    "streak": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.streak"
+    },
+    "subtitle": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.subtitle"
+    },
+    "today": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.today"
+    },
+    "totals": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.totals"
+    },
+    "updated": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.updated"
+    },
+    "work": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.work"
+    },
+    "iit": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.iit"
+    },
+    "auricPeriod": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.auricPeriod"
+    },
+    "sietPeriod": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.sietPeriod"
+    },
+    "gdinPeriod": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.gdinPeriod"
+    },
+    "accountMonth": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.accountMonth"
+    },
+    "creatorPeriod": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.creatorPeriod"
+    },
+    "crewPeriod": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.crewPeriod"
+    },
+    "codePeriod": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.codePeriod"
+    },
+    "codeStart": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.codeStart"
+    },
+    "iitPeriod": {
+      "file": "assets/profile/data/activity.json",
+      "path": "display.iitPeriod"
+    }
+  },
+  "blocks": [
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/portrait.light.svg",
+            "alt": "Nitish R G · Computer vision and AI agents. Open portfolio.",
+            "width": 960,
+            "href": "https://nitish-r-g.github.io/Portfolio/",
+            "still": "assets/readme-ui/portrait.still.svg"
+          }
+        ]
+      },
+      "id": "top"
+    },
+    {
+      "component": "section-navigation",
+      "align": "center",
+      "props": {
+        "items": [
+          {
+            "label": "Awards",
+            "anchor": "awards"
+          },
+          {
+            "label": "Projects",
+            "anchor": "projects"
+          },
+          {
+            "label": "Experience",
+            "anchor": "timeline"
+          },
+          {
+            "label": "Activity",
+            "anchor": "activity"
+          },
+          {
+            "label": "Studies",
+            "anchor": "education"
+          },
+          {
+            "label": "Contact",
+            "anchor": "contact"
+          }
+        ]
+      }
+    },
+    {
+      "component": "paragraph",
+      "props": {
+        "text": "{{data.intro}} and build environments for testing AI agents. I founded Global Data Intelligence Network and co-founded CODESTREAK."
+      }
+    },
+    {
+      "component": "section-header",
+      "id": "awards",
+      "props": {
+        "title": "Recognition"
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/december.light.svg",
+            "alt": "HackerRank Orchestrate, December 2026. Gold, world rank 7 of 4,448 leaderboard entries. Top 1%, score 84.9/100.",
+            "href": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard",
+            "width": 960,
+            "still": "assets/readme-ui/december.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "December 2026 · certificate, score and leaderboard",
+        "children": [
+          {
+            "component": "image-row",
+            "align": "center",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "light": "assets/evidence/d99fd69a13daccdc6af7807a.gif",
+                  "alt": "HackerRank certificate for Nitish R.G. Final rank 7 among 4,459 participants.",
+                  "href": "https://github.com/NITISH-R-G/Campaign-Intelligence-Agent/blob/main/docs/assets/evidence/hackerrank-orchestrate-december26.gif",
+                  "width": 720,
+                  "still": "assets/evidence/400f0871a00d0ae62478b41f.png"
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "The final leaderboard lists 4,448 entries. My certificate counts 4,459 participants. Both place me seventh."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Leaderboard",
+                  "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard"
+                },
+                {
+                  "label": "Saved results",
+                  "url": "https://github.com/NITISH-R-G/Campaign-Intelligence-Agent/blob/f2033719a9c63f17044cfafe5bf9fe2d71f6a964/docs/assets/evidence/final-leaderboard.png"
+                },
+                {
+                  "label": "HackerRank profile",
+                  "url": "https://www.hackerrank.com/profile/nitishrg_8220ps1"
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "I built Campaign Intelligence Agent for Are the Campaigns Working? It evaluates marketing experiments and recommends how to allocate a limited budget."
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Code quality 26.1/30 · Agent output 24.3/30 · AI interview 25.5/30 · Chat transcript 9/10."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Source code",
+                  "url": "https://github.com/NITISH-R-G/Campaign-Intelligence-Agent"
+                },
+                {
+                  "label": "Score breakdown",
+                  "url": "https://github.com/NITISH-R-G/Campaign-Intelligence-Agent/blob/main/docs/competition/achievement.md"
+                }
+              ]
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "My announcement",
+                  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7538979269901930496/"
+                },
+                {
+                  "label": "SIET CSE",
+                  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7538955255816896512/"
+                },
+                {
+                  "label": "Competition recap",
+                  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7538698751658315776/"
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "In June I earned silver and in August I earned bronze. After placing 890th in October, I finished seventh in December."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "My five editions",
+                  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7538609570227781633/"
+                },
+                {
+                  "label": "On fair AI benchmarks",
+                  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7539967271507492864/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/editions.light.svg",
+            "alt": "Orchestrate 2026. May #384, June #73 silver, August #162 bronze, October #890, December #7 gold. Open HackerRank profile.",
+            "href": "https://www.hackerrank.com/profile/nitishrg_8220ps1",
+            "width": 960,
+            "still": "assets/readme-ui/editions.still.svg",
+            "dark": "assets/readme-ui/editions.dark.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/award-0.light.svg",
+            "alt": "Team leader, CODESTREAK: Top 800 of 31,000+ teams, Meta PyTorch OpenEnv Hackathon",
+            "width": 960,
+            "dark": "assets/readme-ui/award-0.dark.svg",
+            "href": "https://nitish-r-g.github.io/Portfolio/#awards",
+            "still": "assets/readme-ui/award-0.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/award-3.light.svg",
+            "alt": "Reached No. 1 globally on the HackerRank SQL practice leaderboard",
+            "width": 960,
+            "dark": "assets/readme-ui/award-3.dark.svg",
+            "href": "https://www.hackerrank.com/profile/nitishrg_8220ps1",
+            "still": "assets/readme-ui/award-3.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/award-4.light.svg",
+            "alt": "One of 5 speakers selected from 3,300+ applicants, Claude Code Builders Conference by Anthropic",
+            "width": 960,
+            "dark": "assets/readme-ui/award-4.dark.svg",
+            "href": "https://nitish-r-g.github.io/Portfolio/#awards",
+            "still": "assets/readme-ui/award-4.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/award-5.light.svg",
+            "alt": "Most Deployable, Tech for Good 2026, GDG Coimbatore",
+            "width": 960,
+            "dark": "assets/readme-ui/award-5.dark.svg",
+            "href": "https://nitish-r-g.github.io/Portfolio/#awards",
+            "still": "assets/readme-ui/award-5.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "Award sources and additional recognition",
+        "children": [
+          {
+            "component": "image-row",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "alt": "HackerRank Orchestrate, June 2026: rank 73 globally.",
+                  "light": "assets/profile/badges/hackerrank-orchestrate.light.svg",
+                  "dark": "assets/profile/badges/hackerrank-orchestrate.dark.svg"
+                },
+                {
+                  "alt": "HackerRank SQL practice leaderboard · achieved global rank 1.",
+                  "light": "assets/profile/badges/hackerrank-sql.light.svg",
+                  "dark": "assets/profile/badges/hackerrank-sql.dark.svg"
+                },
+                {
+                  "alt": "Tech for Good 2026: Most Deployable.",
+                  "light": "assets/profile/badges/tech-for-good.light.svg",
+                  "dark": "assets/profile/badges/tech-for-good.dark.svg"
+                }
+              ]
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "All 11 awards",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#awards"
+                }
+              ]
+            }
+          },
+          {
+            "component": "image-row",
+            "align": "center",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "light": "assets/evidence/18e15e0cd6ef858aa8b054db.svg",
+                  "alt": "Meta",
+                  "href": "https://ai.meta.com/",
+                  "width": 52
+                },
+                {
+                  "light": "assets/evidence/aaa16ace4553ae5eece75d9e.svg",
+                  "alt": "PyTorch",
+                  "href": "https://pytorch.org/",
+                  "width": 52
+                },
+                {
+                  "light": "assets/evidence/c167703fa2fb404f1de9bbbd.svg",
+                  "alt": "Hugging Face",
+                  "href": "https://huggingface.co/",
+                  "width": 52
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "India Innovates 2026 · Top 100 among 25,862+ participants, as reported in my LinkedIn About section."
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "Team leader, CODESTREAK: Top 800 of 31,000+ teams, Meta PyTorch OpenEnv Hackathon",
+              "children": [
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "Source: my portfolio's Awards section."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "HackerRank Orchestrate, June 2026: #73 globally",
+              "children": [
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "Source: my portfolio's Awards section. Also in its About text."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "HackerRank Orchestrate, August 2026: #162 globally",
+              "children": [
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "Source: my portfolio's Awards section. Award date 08.2026."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "Reached No. 1 globally on the HackerRank SQL practice leaderboard",
+              "children": [
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "Source: my portfolio's Awards section. No date is given."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "One of 5 speakers selected from 3,300+ applicants, Claude Code Builders Conference by Anthropic",
+              "children": [
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "Source: my portfolio's Awards section."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "Most Deployable, Tech for Good 2026, GDG Coimbatore",
+              "children": [
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "Source: my portfolio's Awards section. The event ran from 8 to 9 August 2026."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "May Orchestrate, hackathons and community roles",
+              "children": [
+                {
+                  "component": "expandable-section",
+                  "props": {
+                    "summary": "HackerRank Orchestrate, May 2026: #384 globally",
+                    "children": [
+                      {
+                        "component": "link-row",
+                        "props": {
+                          "items": [
+                            {
+                              "label": "Portfolio awards",
+                              "url": "https://nitish-r-g.github.io/Portfolio/#awards"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "component": "expandable-section",
+                  "props": {
+                    "summary": "Accepted: Hack-Nation Global AI Hackathon",
+                    "children": [
+                      {
+                        "component": "link-row",
+                        "props": {
+                          "items": [
+                            {
+                              "label": "Portfolio awards",
+                              "url": "https://nitish-r-g.github.io/Portfolio/#awards"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "component": "expandable-section",
+                  "props": {
+                    "summary": "Accepted: Colosseum Frontier Hackathon",
+                    "children": [
+                      {
+                        "component": "link-row",
+                        "props": {
+                          "items": [
+                            {
+                              "label": "Portfolio awards",
+                              "url": "https://nitish-r-g.github.io/Portfolio/#awards"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "component": "expandable-section",
+                  "props": {
+                    "summary": "Google Product Experts member",
+                    "children": [
+                      {
+                        "component": "link-row",
+                        "props": {
+                          "items": [
+                            {
+                              "label": "Portfolio awards",
+                              "url": "https://nitish-r-g.github.io/Portfolio/#awards"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "component": "expandable-section",
+                  "props": {
+                    "summary": "Student Ambassador, Google, Perplexity and Internshala",
+                    "children": [
+                      {
+                        "component": "link-row",
+                        "props": {
+                          "items": [
+                            {
+                              "label": "Portfolio awards",
+                              "url": "https://nitish-r-g.github.io/Portfolio/#awards"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "component": "image-row",
+                  "align": "center",
+                  "variant": "row",
+                  "props": {
+                    "items": [
+                      {
+                        "light": "assets/readme-ui/award-1.light.svg",
+                        "alt": "HackerRank Orchestrate, June 2026: #73 globally",
+                        "width": 960,
+                        "dark": "assets/readme-ui/award-1.dark.svg",
+                        "href": "https://nitish-r-g.github.io/Portfolio/#awards",
+                        "still": "assets/readme-ui/award-1.still.svg"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "component": "image-row",
+                  "align": "center",
+                  "variant": "row",
+                  "props": {
+                    "items": [
+                      {
+                        "light": "assets/readme-ui/award-2.light.svg",
+                        "alt": "HackerRank Orchestrate, August 2026: #162 globally",
+                        "width": 960,
+                        "dark": "assets/readme-ui/award-2.dark.svg",
+                        "href": "https://nitish-r-g.github.io/Portfolio/#awards",
+                        "still": "assets/readme-ui/award-2.still.svg"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "section-header",
+      "id": "projects",
+      "props": {
+        "title": "Projects"
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/work-0.light.svg",
+            "alt": "ScreenSaathi. Voice guidance for Android. Voice → Find → Guide",
+            "width": 960,
+            "dark": "assets/readme-ui/work-0.dark.svg",
+            "href": "https://github.com/NITISH-R-G/ScreenSaathi",
+            "still": "assets/readme-ui/work-0.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "ScreenSaathi · architecture, safety and release",
+        "children": [
+          {
+            "component": "project-card",
+            "variant": "outline",
+            "align": "center",
+            "link": "https://github.com/NITISH-R-G/ScreenSaathi",
+            "props": {
+              "name": "ScreenSaathi",
+              "summary": "An open-source Android copilot that finds the on-screen element you need and highlights it. You do the tapping.",
+              "status": "Award",
+              "facts": [
+                "Most Deployable, Tech for Good 2026, GDG Coimbatore"
+              ],
+              "stack": [
+                "Kotlin",
+                "Android Accessibility API",
+                "Sarvam AI"
+              ]
+            }
+          },
+          {
+            "component": "image-row",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "light": "https://shieldcn.dev/github/release/NITISH-R-G/ScreenSaathi.svg?mode=light",
+                  "dark": "https://shieldcn.dev/github/release/NITISH-R-G/ScreenSaathi.svg?mode=dark",
+                  "alt": "ScreenSaathi release"
+                },
+                {
+                  "light": "https://shieldcn.dev/github/ci/NITISH-R-G/ScreenSaathi.svg?mode=light",
+                  "dark": "https://shieldcn.dev/github/ci/NITISH-R-G/ScreenSaathi.svg?mode=dark",
+                  "alt": "ScreenSaathi ci"
+                },
+                {
+                  "light": "https://shieldcn.dev/github/downloads/NITISH-R-G/ScreenSaathi.svg?mode=light",
+                  "dark": "https://shieldcn.dev/github/downloads/NITISH-R-G/ScreenSaathi.svg?mode=dark",
+                  "alt": "ScreenSaathi downloads"
+                },
+                {
+                  "light": "https://shieldcn.dev/github/stars/NITISH-R-G/ScreenSaathi.svg?mode=light",
+                  "dark": "https://shieldcn.dev/github/stars/NITISH-R-G/ScreenSaathi.svg?mode=dark",
+                  "alt": "ScreenSaathi stars"
+                },
+                {
+                  "light": "https://shieldcn.dev/github/forks/NITISH-R-G/ScreenSaathi.svg?mode=light",
+                  "dark": "https://shieldcn.dev/github/forks/NITISH-R-G/ScreenSaathi.svg?mode=dark",
+                  "alt": "ScreenSaathi forks"
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "See the app on Android",
+              "children": [
+                {
+                  "component": "image-row",
+                  "align": "center",
+                  "variant": "row",
+                  "props": {
+                    "items": [
+                      {
+                        "light": "assets/evidence/144d56a9d4cd491a0d7274d1.png",
+                        "alt": "ScreenSaathi accepting a spoken request",
+                        "href": "https://nitish-r-g.github.io/ScreenSaathi/",
+                        "width": 252
+                      },
+                      {
+                        "light": "assets/evidence/aef535b4f976dd1f8fff7172.png",
+                        "alt": "ScreenSaathi highlighting the destination field",
+                        "href": "https://nitish-r-g.github.io/ScreenSaathi/",
+                        "width": 252
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "The app builds and runs without a Sarvam key: each network step has a deterministic fallback in StepEngine."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Watch the demo",
+                  "url": "https://youtu.be/WbIwvIz-xqk"
+                }
+              ]
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Repository",
+                  "url": "https://github.com/NITISH-R-G/ScreenSaathi"
+                },
+                {
+                  "label": "v0.1.0 release",
+                  "url": "https://github.com/NITISH-R-G/ScreenSaathi/releases/tag/v0.1.0"
+                },
+                {
+                  "label": "SafetyGuard.kt",
+                  "url": "https://github.com/NITISH-R-G/ScreenSaathi/blob/257580892ecbb4eb352edfeacd6631e06027ab1f/src/ScreenSaathi/app/src/main/java/com/screensaathi/session/SafetyGuard.kt"
+                },
+                {
+                  "label": "Tests",
+                  "url": "https://github.com/NITISH-R-G/ScreenSaathi/blob/257580892ecbb4eb352edfeacd6631e06027ab1f/src/ScreenSaathi/app/src/test/java/com/screensaathi/session/SafetyGuardTest.kt"
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "Explore the architecture",
+              "children": [
+                {
+                  "component": "architecture-flow",
+                  "animation": "pulse-flow",
+                  "props": {
+                    "title": "ScreenSaathi, steps in run order",
+                    "steps": [
+                      {
+                        "label": "Voice request",
+                        "detail": "Saaras speech-to-text returns the transcript and the language: Hindi, Tamil or English."
+                      },
+                      {
+                        "label": "Planner",
+                        "detail": "Reads the read-only screen snapshot. Sarvam-105B returns a plan through a forced tool call."
+                      },
+                      {
+                        "label": "Target resolution",
+                        "detail": "Ranks on-screen elements against the request. A near-tie is reported as ambiguous, not guessed."
+                      },
+                      {
+                        "label": "SafetyGuard",
+                        "detail": "Checks the plan against the snapshot. Refuses an irreversible jump over a blank field, and a plan the screen cannot support."
+                      },
+                      {
+                        "label": "Highlight",
+                        "detail": "The overlay rings the target, and Bulbul speaks the instruction."
+                      },
+                      {
+                        "label": "You tap",
+                        "detail": "The app never taps for you. A screen change loops back to the planner."
+                      }
+                    ],
+                    "loop": {
+                      "from": 6,
+                      "to": 2
+                    }
+                  }
+                },
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "If the key is missing or a call fails, a deterministic StepEngine takes over, with no network calls."
+                  }
+                },
+                {
+                  "component": "rich-text",
+                  "props": {
+                    "items": [
+                      [
+                        {
+                          "text": "Steps follow the "
+                        },
+                        {
+                          "label": "architecture document",
+                          "url": "https://github.com/NITISH-R-G/ScreenSaathi/blob/257580892ecbb4eb352edfeacd6631e06027ab1f/src/ScreenSaathi/docs/ARCHITECTURE.md"
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "label": "SessionController.kt",
+                          "url": "https://github.com/NITISH-R-G/ScreenSaathi/blob/257580892ecbb4eb352edfeacd6631e06027ab1f/src/ScreenSaathi/app/src/main/java/com/screensaathi/session/SessionController.kt"
+                        },
+                        {
+                          "text": " at the pinned commit. The planner's own confidence is not treated as evidence: "
+                        },
+                        {
+                          "label": "SafetyGuard",
+                          "url": "https://github.com/NITISH-R-G/ScreenSaathi/blob/257580892ecbb4eb352edfeacd6631e06027ab1f/src/ScreenSaathi/app/src/main/java/com/screensaathi/session/SafetyGuard.kt"
+                        },
+                        {
+                          "text": " checks each plan against the screen snapshot."
+                        }
+                      ]
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/work-1.light.svg",
+            "alt": "Reference Resolution. Find a target by appearance. Read → Compare → Edit",
+            "width": 960,
+            "dark": "assets/readme-ui/work-1.dark.svg",
+            "href": "https://nitish-r-g.github.io/Portfolio/environments/reference-resolution/",
+            "still": "assets/readme-ui/work-1.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "Reference Resolution · action loop and baselines",
+        "children": [
+          {
+            "component": "project-card",
+            "variant": "outline",
+            "align": "center",
+            "link": "https://nitish-r-g.github.io/Portfolio/environments/reference-resolution/",
+            "props": {
+              "name": "Reference Resolution Environment",
+              "summary": "An agent edits the one element it can only identify by how it looks, within a fixed comparison budget.",
+              "status": "Baselines over seeds 0 to 999",
+              "facts": [
+                "Reference policy 100%. Guessing 5 to 12%. Attribute matching 12 to 31%."
+              ],
+              "stack": [
+                "JavaScript",
+                "OpenEnv adapter",
+                "Browser demo"
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "The 100 percent row is the reference policy, which parses the instruction and sees only observations. It shows the task is solvable and is not a model result. The verifier judges the final document, not the route taken."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Run it in your browser",
+                  "url": "https://nitish-r-g.github.io/Portfolio/environments/reference-resolution/"
+                },
+                {
+                  "label": "Source folder",
+                  "url": "https://github.com/NITISH-R-G/Portfolio/tree/5efd704c5734d1e39ba95e81791460bf5f467daf/src/environments/reference-resolution"
+                },
+                {
+                  "label": "baselines.json",
+                  "url": "https://github.com/NITISH-R-G/Portfolio/blob/5efd704c5734d1e39ba95e81791460bf5f467daf/src/environments/reference-resolution/baselines.json"
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "Explore the architecture",
+              "children": [
+                {
+                  "component": "architecture-flow",
+                  "animation": "pulse-flow",
+                  "props": {
+                    "title": "Reference Resolution Environment, the action loop",
+                    "steps": [
+                      {
+                        "label": "Instruction",
+                        "detail": "Refers to one element by how it looks when rendered, through a chain of references."
+                      },
+                      {
+                        "label": "Document",
+                        "detail": "Lists id, shape and fill for each element. Geometry is hidden."
+                      },
+                      {
+                        "label": "Agent",
+                        "detail": "Sees observations only. Chooses compare, set_fill or submit."
+                      },
+                      {
+                        "label": "Environment",
+                        "detail": "Each action costs a step. A compare also costs one comparison. A rejected action costs -0.02 of reward."
+                      },
+                      {
+                        "label": "Verifier",
+                        "detail": "On submit, checks the final document, not the route taken."
+                      },
+                      {
+                        "label": "Score",
+                        "detail": "Reward is +1 when the verifier passes. Score is the success rate over fixed seeds, with a Wilson 95% interval."
+                      }
+                    ],
+                    "loop": {
+                      "from": 4,
+                      "to": 3
+                    }
+                  }
+                },
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "The loop repeats until submit or the step limit. The published baselines are three policies that see only observations."
+                  }
+                },
+                {
+                  "component": "rich-text",
+                  "props": {
+                    "items": [
+                      [
+                        {
+                          "text": "Steps follow the environment's "
+                        },
+                        {
+                          "label": "README",
+                          "url": "https://github.com/NITISH-R-G/Portfolio/blob/5efd704c5734d1e39ba95e81791460bf5f467daf/src/environments/reference-resolution/README.md"
+                        },
+                        {
+                          "text": " and "
+                        },
+                        {
+                          "label": "verifier.js",
+                          "url": "https://github.com/NITISH-R-G/Portfolio/blob/5efd704c5734d1e39ba95e81791460bf5f467daf/src/environments/reference-resolution/verifier.js"
+                        },
+                        {
+                          "text": " at the pinned commit."
+                        }
+                      ]
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/work-2.light.svg",
+            "alt": "EV Grid Oracle. EV dispatch in Bangalore. State → Route → Reward",
+            "width": 960,
+            "dark": "assets/readme-ui/work-2.dark.svg",
+            "href": "https://github.com/NITISH-R-G/ev-grid-oracle",
+            "still": "assets/readme-ui/work-2.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "EV Grid Oracle · routing and training notebook",
+        "children": [
+          {
+            "component": "project-card",
+            "variant": "outline",
+            "align": "center",
+            "link": "https://github.com/NITISH-R-G/ev-grid-oracle",
+            "props": {
+              "name": "EV Grid Oracle",
+              "summary": "An OpenEnv environment that simulates Bangalore's EV charging grid. A GRPO notebook trains a small language model to route vehicles.",
+              "status": "Engineering",
+              "facts": [
+                "Reward breakdown logged, anti-cheat flags, deterministic stress scenarios."
+              ],
+              "stack": [
+                "Python",
+                "OpenEnv",
+                "GRPO notebook"
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "The repository README lists the GRPO loss and reward plots as still to be exported from a GPU run, so this card makes no training-result claim."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Training notebook",
+                  "url": "https://github.com/NITISH-R-G/ev-grid-oracle/blob/c110413fa6aa8e0c8902558dfdad41fe78408df4/training/train_grpo.ipynb"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/work-3.light.svg",
+            "alt": "SVG Ambiguity Bench · Qwen2.5-Coder 3B selected the correct target in 4.4% of description trials and 92.8% of named ID trials.",
+            "width": 960,
+            "dark": "assets/readme-ui/work-3.dark.svg",
+            "href": "https://github.com/NITISH-R-G/svg-ambiguity-bench",
+            "still": "assets/readme-ui/work-3.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "SVG Ambiguity Bench · study design and results",
+        "children": [
+          {
+            "component": "project-card",
+            "variant": "outline",
+            "align": "center",
+            "link": "https://github.com/NITISH-R-G/svg-ambiguity-bench",
+            "props": {
+              "name": "svg-ambiguity-bench",
+              "summary": "A pre-registered study of whether small local models can find the SVG element an instruction describes, and what naming its id changes.",
+              "status": "Results, Qwen2.5-Coder 3B",
+              "facts": [
+                "Identified the target 4.4% of the time when described, 92.8% when its id was named."
+              ],
+              "stack": [
+                "Python",
+                "Pre-registered",
+                "Archived on Zenodo"
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "On the models that passed the pre-registered data-quality check, the format-matched control showed no effect beyond the minimum detectable effect."
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "The one model that would have exceeded it, a 7B model, is excluded by that check."
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Qwen2.5-Coder 3B identified the target 4.4 percent of the time when it was described (95 percent cluster interval 1.7 to 7.8) and 92.8 percent when its id was named (88.3 to 96.7)."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Pre-registered results",
+                  "url": "https://github.com/NITISH-R-G/svg-ambiguity-bench/blob/305ae554d89abf7410e0e55b2c8725b8779e3ec7/docs/08-study-v3-results.md"
+                },
+                {
+                  "label": "Limitations",
+                  "url": "https://github.com/NITISH-R-G/svg-ambiguity-bench/blob/305ae554d89abf7410e0e55b2c8725b8779e3ec7/LIMITATIONS.md"
+                },
+                {
+                  "label": "Archived on Zenodo",
+                  "url": "https://doi.org/10.5281/zenodo.21682240"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "More projects and competition work",
+        "children": [
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Multi-Modal Evidence Review",
+                  "url": "https://github.com/NITISH-R-G/Multi-Modal-Evidence-Review"
+                },
+                {
+                  "label": "Support Resolution Engine",
+                  "url": "https://github.com/NITISH-R-G/support-resolution-engine"
+                },
+                {
+                  "label": "Campaign Intelligence Agent",
+                  "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard"
+                },
+                {
+                  "label": "Project archive",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#projects"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "section-header",
+      "id": "timeline",
+      "props": {
+        "title": "Experience"
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/role-7.light.svg",
+            "alt": "Computer Vision Research Intern, Auric AI Labs · {{data.auricPeriod}} · {{data.auric}}",
+            "width": 960,
+            "still": "assets/readme-ui/role-7.still.svg",
+            "href": "https://www.auricai.in/"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "Computer Vision Research Intern, Auric AI Labs",
+        "children": [
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Computer vision research with Python at Auric AI Labs, {{data.auricPeriod}}."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Experience record",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#experience"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/role-9.light.svg",
+            "alt": "Co-founder and Lead Organiser, CODESTREAK · {{data.codePeriod}} · {{data.code}}",
+            "width": 960,
+            "still": "assets/readme-ui/role-9.still.svg",
+            "href": "https://nitish-r-g.github.io/Portfolio/#experience-codestreak"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "Co-founder and Lead Organiser, CODESTREAK",
+        "children": [
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "I co-founded CODESTREAK in {{data.codeStart}} and led the team in the Meta PyTorch OpenEnv Hackathon."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Experience record",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#experience"
+                }
+              ]
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "GDG team story",
+                  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7492510469023490048/"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/role-8.light.svg",
+            "alt": "AI Engineer Intern, Infosys Springboard · Dec 2025 – Feb 2026",
+            "width": 960,
+            "still": "assets/readme-ui/role-8.still.svg",
+            "href": "https://www.infosys.com/about/springboard.html"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "AI Engineer Intern, Infosys Springboard",
+        "children": [
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Remote AI engineering internship with Flutter and Dart, December 2025 to February 2026."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Experience record",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#experience"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "Earlier internships · August to November 2025",
+        "children": [
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "SCJ Entertainments · AI Engineer Intern",
+              "children": [
+                {
+                  "component": "experience-card",
+                  "props": {
+                    "organisation": "SCJ Entertainments",
+                    "role": "AI Engineer Intern",
+                    "period": "Aug – Nov 2025",
+                    "location": "Remote",
+                    "summary": "Listed in the Experience section of my portfolio."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "EVOASTRA Ventures Pvt Ltd · Data Scientist Intern",
+              "children": [
+                {
+                  "component": "experience-card",
+                  "props": {
+                    "organisation": "EVOASTRA Ventures Pvt Ltd",
+                    "role": "Data Scientist Intern",
+                    "period": "Sep – Nov 2025",
+                    "location": "Remote",
+                    "skills": [
+                      "Python",
+                      "pandas",
+                      "scikit-learn",
+                      "EDA"
+                    ],
+                    "summary": "Listed in the Experience section of my portfolio."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "Encolink · Front-End Development Intern",
+              "children": [
+                {
+                  "component": "experience-card",
+                  "props": {
+                    "organisation": "Encolink",
+                    "role": "Front-End Development Intern",
+                    "period": "Oct – Nov 2025",
+                    "location": "Remote",
+                    "skills": [
+                      "JavaScript",
+                      "CSS",
+                      "Responsive design",
+                      "Accessibility"
+                    ],
+                    "summary": "Listed in the Experience section of my portfolio."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "Suvidha Foundation · Machine Learning Intern",
+              "children": [
+                {
+                  "component": "experience-card",
+                  "props": {
+                    "organisation": "Suvidha Foundation",
+                    "role": "Machine Learning Intern",
+                    "period": "Aug – Oct 2025",
+                    "location": "Remote",
+                    "skills": [
+                      "Python",
+                      "scikit-learn",
+                      "ML pipelines",
+                      "Hyperparameter tuning"
+                    ],
+                    "summary": "Listed in the Experience section of my portfolio."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Portfolio experience",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#experience"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "Leadership and memberships",
+        "children": [
+          {
+            "component": "image-row",
+            "align": "center",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "light": "assets/evidence/a2dca098cf1ad7edeb5242ca.svg",
+                  "alt": "Project NANDA",
+                  "href": "https://projectnanda.org/",
+                  "width": 56
+                },
+                {
+                  "light": "assets/evidence/db04aa87719392f22aa280fa.svg",
+                  "alt": "NVIDIA Developer Program",
+                  "href": "https://developer.nvidia.com/",
+                  "width": 56
+                },
+                {
+                  "light": "assets/evidence/7f331fc622a549ee61f0c228.svg",
+                  "alt": "AMD Developer Program",
+                  "href": "https://www.amd.com/en/developer.html",
+                  "width": 56
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "I organised PSGPS NEXUS for 1,000+ participants, lead the coding club at SIET and work with Project NANDA at the MIT Media Lab."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Valkey meetup at Google Ananta",
+                  "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7531348425070780416/"
+                }
+              ]
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Portfolio",
+                  "url": "https://nitish-r-g.github.io/Portfolio/"
+                }
+              ]
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "Earlier LinkedIn records · not independently rechecked",
+              "children": [
+                {
+                  "component": "expandable-section",
+                  "props": {
+                    "summary": "Campus Crew Leader, HackerRank (LinkedIn only)",
+                    "children": [
+                      {
+                        "component": "experience-card",
+                        "props": {
+                          "role": "Campus Crew Leader",
+                          "organisation": "HackerRank",
+                          "period": "{{data.crewPeriod}} · {{data.crew}}",
+                          "summary": "Source: my LinkedIn profile. My portfolio does not list this role."
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "component": "expandable-section",
+                  "props": {
+                    "summary": "Creator, 8x (LinkedIn only)",
+                    "children": [
+                      {
+                        "component": "experience-card",
+                        "props": {
+                          "role": "Creator",
+                          "organisation": "8x",
+                          "period": "{{data.creatorPeriod}} · {{data.creator}}",
+                          "summary": "Source: my LinkedIn profile. My portfolio does not list this role."
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "component": "expandable-section",
+                  "props": {
+                    "summary": "Founder, Global Data Intelligence Network (LinkedIn only)",
+                    "children": [
+                      {
+                        "component": "experience-card",
+                        "props": {
+                          "role": "Founder",
+                          "organisation": "Global Data Intelligence Network",
+                          "period": "{{data.gdinPeriod}} · {{data.gdin}}",
+                          "summary": "Source: my LinkedIn profile. My portfolio's About text mentions the founding, without dates."
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "Memberships, not jobs (from LinkedIn): NVIDIA 6G Developer Program, from March 2026; NVIDIA Developer Program, from February 2026; AMD AI Developer Program, from January 2026; Undergraduate Artificial Intelligence Society, member, from December 2025; IAENG, member, from August 2025; Indigo Squad, Mood Indigo, IIT Bombay, from August 2025."
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "section-header",
+      "id": "activity",
+      "props": {
+        "title": "Activity"
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/calendar.light.svg",
+            "alt": "Weekly contributions from GitHub, oldest first. Updated {{data.updated}}.",
+            "width": 960,
+            "dark": "assets/readme-ui/calendar.dark.svg",
+            "still": "assets/readme-ui/calendar.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "rich-text",
+      "variant": "small",
+      "props": {
+        "items": [
+          [
+            {
+              "text": "GitHub GraphQL recorded {{data.TOTAL}} contributions in the 12 months through {{data.UPDATED}}. {{data.restricted}}"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "alt": "Badge loads of this profile, counted by shieldcn each time the image is requested. Not unique visitors.",
+            "light": "https://shieldcn.dev/views/user/NITISH-R-G.svg?label=badge+loads&mode=light",
+            "dark": "https://shieldcn.dev/views/user/NITISH-R-G.svg?label=badge+loads&mode=dark"
+          },
+          {
+            "alt": "GitHub followers",
+            "light": "https://shieldcn.dev/github/followers/NITISH-R-G.svg?mode=light",
+            "dark": "https://shieldcn.dev/github/followers/NITISH-R-G.svg?mode=dark"
+          },
+          {
+            "alt": "Stars across public repositories",
+            "light": "https://shieldcn.dev/github/user-stars/NITISH-R-G.svg?mode=light",
+            "dark": "https://shieldcn.dev/github/user-stars/NITISH-R-G.svg?mode=dark"
+          }
+        ]
+      }
+    },
+    {
+      "component": "paragraph",
+      "props": {
+        "text": "{{data.streak}}. Views count badge loads. GitHub may cache live counts."
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "Daily heatmap, 3D skyline and commit history",
+        "children": [
+          {
+            "component": "image-row",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "light": "assets/readme-ui/heatmap.light.svg",
+                  "dark": "assets/readme-ui/heatmap.dark.svg",
+                  "still": "assets/readme-ui/heatmap.still.svg",
+                  "width": 960,
+                  "alt": "Daily contributions by week, Sunday first. Higher contrast indicates more activity."
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "{{data.today}}"
+            }
+          },
+          {
+            "component": "activity-skyline",
+            "props": {
+              "caption": "Each column is a week and each block is a day, from GitHub's contribution calendar for the last 12 months. Block height grows with the square root of that day's count.",
+              "weeks": {
+                "$data": "weeks"
+              }
+            }
+          },
+          {
+            "component": "rich-text",
+            "variant": "small",
+            "props": {
+              "items": [
+                [
+                  {
+                    "label": "Download skyline (STL)",
+                    "url": "https://raw.githubusercontent.com/NITISH-R-G/NITISH-R-G/HEAD/assets/profile/models/contribution-skyline.stl"
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "component": "image-row",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "alt": "Cumulative commit contributions in monthly windows since the account was created in {{data.accountMonth}}.",
+                  "light": "assets/profile/charts/commit-history.light.svg",
+                  "dark": "assets/profile/charts/commit-history.dark.svg",
+                  "width": 400
+                }
+              ]
+            }
+          },
+          {
+            "component": "image-row",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "alt": "Contributions in the last 12 months, from GitHub's contribution calendar.",
+                  "light": "assets/profile/badges/contributions-12m.light.svg",
+                  "dark": "assets/profile/badges/contributions-12m.dark.svg"
+                },
+                {
+                  "alt": "Commit contributions, lifetime, from GitHub's contribution data.",
+                  "light": "assets/profile/badges/commits-lifetime.light.svg",
+                  "dark": "assets/profile/badges/commits-lifetime.dark.svg"
+                },
+                {
+                  "alt": "Month the GitHub account was created.",
+                  "light": "assets/profile/badges/github-since.light.svg",
+                  "dark": "assets/profile/badges/github-since.dark.svg"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "Public repositories and engineering activity",
+        "children": [
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "{{data.totals}}"
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "{{data.work}}"
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Most active by my default-branch commits over 30 days · {{data.commits30}}"
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Latest pushes · {{data.pushed}}"
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Newest original repositories · {{data.created}}"
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Public organizations · {{data.orgs}}"
+            }
+          },
+          {
+            "component": "expandable-section",
+            "props": {
+              "summary": "Project status and releases",
+              "children": [
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "{{data.project0}}"
+                  }
+                },
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "{{data.project1}}"
+                  }
+                },
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "{{data.project2}}"
+                  }
+                },
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "{{data.project3}}"
+                  }
+                },
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "{{data.project4}}"
+                  }
+                },
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "{{data.project5}}"
+                  }
+                },
+                {
+                  "component": "paragraph",
+                  "props": {
+                    "text": "{{data.project6}}"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "section-header",
+      "id": "stack",
+      "props": {
+        "title": "Stack"
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/logo-python.light.svg",
+            "alt": "python",
+            "width": 49,
+            "dark": "assets/readme-ui/logo-python.dark.svg",
+            "href": "https://python.org",
+            "still": "assets/readme-ui/logo-python.still.svg"
+          },
+          {
+            "light": "assets/readme-ui/logo-javascript.light.svg",
+            "alt": "javascript",
+            "width": 49,
+            "dark": "assets/readme-ui/logo-javascript.dark.svg",
+            "href": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+            "still": "assets/readme-ui/logo-javascript.still.svg"
+          },
+          {
+            "light": "assets/readme-ui/logo-kotlin.light.svg",
+            "alt": "kotlin",
+            "width": 49,
+            "dark": "assets/readme-ui/logo-kotlin.dark.svg",
+            "href": "https://kotlinlang.org",
+            "still": "assets/readme-ui/logo-kotlin.still.svg"
+          },
+          {
+            "light": "assets/readme-ui/logo-pytorch.light.svg",
+            "alt": "pytorch",
+            "width": 49,
+            "dark": "assets/readme-ui/logo-pytorch.dark.svg",
+            "href": "https://pytorch.org",
+            "still": "assets/readme-ui/logo-pytorch.still.svg"
+          },
+          {
+            "light": "assets/readme-ui/logo-hackerrank.light.svg",
+            "alt": "hackerrank",
+            "width": 49,
+            "dark": "assets/readme-ui/logo-hackerrank.dark.svg",
+            "href": "https://hackerrank.com",
+            "still": "assets/readme-ui/logo-hackerrank.still.svg"
+          },
+          {
+            "light": "assets/readme-ui/logo-github.light.svg",
+            "alt": "github",
+            "width": 49,
+            "dark": "assets/readme-ui/logo-github.dark.svg",
+            "href": "https://github.com/NITISH-R-G",
+            "still": "assets/readme-ui/logo-github.still.svg"
+          }
+        ]
+      }
+    },
+    {
+      "component": "language-distribution",
+      "id": "languages",
+      "animation": "stagger-reveal",
+      "props": {
+        "languages": {
+          "$data": "languages"
+        }
+      }
+    },
+    {
+      "component": "paragraph",
+      "props": {
+        "text": "Top six languages by bytes across my public, non-fork repositories."
+      }
+    },
+    {
+      "component": "section-header",
+      "id": "education",
+      "props": {
+        "title": "Education"
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/study-37.light.svg",
+            "alt": "B.S. Data Science and Applications, Indian Institute of Technology Madras",
+            "width": 960,
+            "still": "assets/readme-ui/study-37.still.svg",
+            "href": "https://study.iitm.ac.in/ds/"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "B.S. Data Science and Applications, Indian Institute of Technology Madras",
+        "children": [
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Indian Institute of Technology Madras · {{data.iitPeriod}} · {{data.iit}}."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/readme-ui/study-38.light.svg",
+            "alt": "B.E. Computer Science and Engineering, Sri Shakthi Institute of Engineering and Technology",
+            "width": 960,
+            "dark": "assets/readme-ui/study-38.dark.svg",
+            "still": "assets/readme-ui/study-38.still.svg",
+            "href": "https://siet.ac.in/"
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "B.E. Computer Science and Engineering, Sri Shakthi Institute of Engineering and Technology",
+        "children": [
+          {
+            "component": "education-list",
+            "props": {
+              "items": [
+                {
+                  "institution": "Sri Shakthi Institute of Engineering and Technology",
+                  "degree": "B.E. Computer Science and Engineering",
+                  "period": "{{data.sietPeriod}} · {{data.siet}}",
+                  "detail": "Dates from my portfolio."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "section-header",
+      "id": "certifications",
+      "props": {
+        "title": "Credentials"
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "Oracle Cloud Infrastructure 2025",
+        "children": [
+          {
+            "component": "image-row",
+            "align": "center",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "light": "assets/readme-ui/credential-40.light.svg",
+                  "alt": "Oracle Cloud Infrastructure 2025 · Oracle",
+                  "width": 960,
+                  "href": "https://www.oracle.com/",
+                  "still": "assets/readme-ui/credential-40.still.svg"
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Issuer: Oracle. Dated January 2025 on my portfolio."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Portfolio record",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#certs"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "HackerRank · SQL Gold, three SQL certificates and Java Basic",
+        "children": [
+          {
+            "component": "image-row",
+            "align": "center",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "light": "assets/readme-ui/credential-41.light.svg",
+                  "alt": "HackerRank 5-Star Gold, SQL · HackerRank",
+                  "width": 960,
+                  "href": "https://www.hackerrank.com/profile/nitishrg_8220ps1",
+                  "still": "assets/readme-ui/credential-41.still.svg"
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Issuer: HackerRank."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Portfolio record",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#certs"
+                }
+              ]
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "SQL Basic",
+                  "url": "https://www.hackerrank.com/certificates/a779c6829b4a"
+                },
+                {
+                  "label": "SQL Intermediate",
+                  "url": "https://www.hackerrank.com/certificates/bfb1b1489b43"
+                },
+                {
+                  "label": "SQL Advanced",
+                  "url": "https://www.hackerrank.com/certificates/b3b1523fcba0"
+                },
+                {
+                  "label": "Java Basic",
+                  "url": "https://www.hackerrank.com/certificates/49b2f7f51fdd"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "Google Gemini Certified University Student",
+        "children": [
+          {
+            "component": "image-row",
+            "align": "center",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "light": "assets/readme-ui/credential-42.light.svg",
+                  "alt": "Google Gemini Certified University Student · Google",
+                  "width": 960,
+                  "href": "https://gemini.google.com/",
+                  "still": "assets/readme-ui/credential-42.still.svg"
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Issuer: Google."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Portfolio record",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#certs"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "AWS AI/ML Certifications",
+        "children": [
+          {
+            "component": "image-row",
+            "align": "center",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "light": "assets/readme-ui/credential-43.light.svg",
+                  "alt": "AWS AI/ML Certifications · AWS",
+                  "width": 960,
+                  "href": "https://aws.amazon.com/",
+                  "still": "assets/readme-ui/credential-43.still.svg"
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Issuer: AWS."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Portfolio record",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#certs"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "expandable-section",
+      "props": {
+        "summary": "McKinsey Forward Program",
+        "children": [
+          {
+            "component": "image-row",
+            "align": "center",
+            "variant": "row",
+            "props": {
+              "items": [
+                {
+                  "light": "assets/readme-ui/credential-44.light.svg",
+                  "alt": "McKinsey Forward Program · McKinsey",
+                  "width": 960,
+                  "dark": "assets/readme-ui/credential-44.dark.svg",
+                  "href": "https://mckinsey.com",
+                  "still": "assets/readme-ui/credential-44.still.svg"
+                }
+              ]
+            }
+          },
+          {
+            "component": "paragraph",
+            "props": {
+              "text": "Issuer: McKinsey."
+            }
+          },
+          {
+            "component": "link-row",
+            "props": {
+              "items": [
+                {
+                  "label": "Portfolio record",
+                  "url": "https://nitish-r-g.github.io/Portfolio/#certs"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "component": "section-header",
+      "id": "contact",
+      "props": {
+        "title": "Contact"
+      }
+    },
+    {
+      "component": "image-row",
+      "align": "center",
+      "variant": "row",
+      "props": {
+        "items": [
+          {
+            "light": "assets/profile/header/hero.light.svg",
+            "dark": "assets/profile/header/hero.dark.svg",
+            "alt": "Nitish R G · {{data.subtitle}}",
+            "href": "https://nitish-r-g.github.io/Portfolio/"
+          }
+        ]
+      }
+    },
+    {
+      "component": "link-row",
+      "props": {
+        "items": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/NITISH-R-G"
+          },
+          {
+            "label": "Portfolio",
+            "url": "https://nitish-r-g.github.io/Portfolio/"
+          },
+          {
+            "label": "HackerRank",
+            "url": "https://www.hackerrank.com/profile/nitishrg_8220ps1"
+          }
+        ]
+      }
+    },
+    {
+      "component": "rich-text",
+      "variant": "small",
+      "props": {
+        "items": [
+          [
+            {
+              "text": "Typography: Montserrat Italic, "
+            },
+            {
+              "label": "SIL Open Font License 1.1",
+              "url": "https://openfontlicense.org/"
+            },
+            {
+              "text": ", outlined to paths. Badges, the header and the charts are drawn by a vendored copy of "
+            },
+            {
+              "label": "shieldcn",
+              "url": "https://shieldcn.dev"
+            },
+            {
+              "text": " (MIT). Live badges use shieldcn typography."
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "component": "section-navigation",
+      "align": "center",
+      "props": {
+        "items": [
+          {
+            "label": "Back to top",
+            "anchor": "top"
+          }
+        ]
+      }
+    }
+  ]
+}

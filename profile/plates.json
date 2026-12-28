@@ -1,0 +1,270 @@
+{
+  "portrait": {
+    "kind": "cover",
+    "name_text": "NITISH R G",
+    "role": "Computer vision",
+    "caption": "AI agents"
+  },
+  "work-0": {
+    "kind": "strip",
+    "label": "ANDROID  /  KOTLIN",
+    "title": "ScreenSaathi",
+    "detail": "Voice guidance for Android",
+    "steps": [
+      "Voice",
+      "Find",
+      "Guide"
+    ],
+    "variant": "flow",
+    "symbols": [
+      "voice",
+      "search",
+      "highlight"
+    ]
+  },
+  "work-1": {
+    "kind": "strip",
+    "label": "AGENT ENVIRONMENT",
+    "title": "Reference Resolution",
+    "detail": "Find a target by appearance",
+    "steps": [
+      "Read",
+      "Compare",
+      "Edit"
+    ],
+    "variant": "flow",
+    "symbols": [
+      "document",
+      "compare",
+      "edit"
+    ]
+  },
+  "work-2": {
+    "kind": "strip",
+    "label": "OPENENV  /  PYTHON",
+    "title": "EV Grid Oracle",
+    "detail": "EV dispatch in Bangalore",
+    "steps": [
+      "State",
+      "Route",
+      "Reward"
+    ],
+    "variant": "flow",
+    "symbols": [
+      "battery",
+      "route",
+      "check"
+    ]
+  },
+  "work-3": {
+    "kind": "strip",
+    "label": "SVG  /  QWEN2.5-CODER 3B",
+    "title": "SVG Ambiguity Bench",
+    "detail": "Correct target selection",
+    "variant": "flow",
+    "comparison": [
+      [
+        "Description",
+        4.4
+      ],
+      [
+        "Named ID",
+        92.8
+      ]
+    ]
+  },
+  "award-0": {
+    "kind": "strip",
+    "label": "Top 800",
+    "title": "Meta PyTorch OpenEnv",
+    "detail": "31,000+ teams · Led CODESTREAK"
+  },
+  "award-1": {
+    "kind": "strip",
+    "label": "#73",
+    "title": "HackerRank Orchestrate",
+    "detail": "Global rank · June 2026"
+  },
+  "award-2": {
+    "kind": "strip",
+    "label": "#162",
+    "title": "HackerRank Orchestrate",
+    "detail": "Global rank · August 2026"
+  },
+  "award-3": {
+    "kind": "strip",
+    "label": "#1",
+    "title": "HackerRank SQL",
+    "detail": "Peak global practice rank"
+  },
+  "award-4": {
+    "kind": "strip",
+    "label": "1 of 5",
+    "title": "Claude Code Builders",
+    "detail": "Speakers from 3,300+ applicants"
+  },
+  "award-5": {
+    "kind": "strip",
+    "label": "GDG Coimbatore",
+    "title": "Most Deployable",
+    "detail": "Tech for Good 2026",
+    "variant": "feature"
+  },
+  "role-7": {
+    "kind": "brand",
+    "label": "Auric AI Labs",
+    "title": "Computer Vision Research Intern",
+    "detail": "Sep 2026 – Jan 2027",
+    "asset": "auric",
+    "width": 296,
+    "plate": "#080808"
+  },
+  "role-9": {
+    "kind": "brand",
+    "label": "CODESTREAK",
+    "title": "Co-founder and Lead Organiser",
+    "detail": "Nov 2025 – present",
+    "asset": "codestreak",
+    "width": 168,
+    "plate": "#080808"
+  },
+  "role-8": {
+    "kind": "brand",
+    "label": "Infosys Springboard",
+    "title": "AI Engineer Intern",
+    "detail": "Dec 2025 – Feb 2026",
+    "asset": "si-infosys",
+    "width": 196,
+    "plate": "#ffffff"
+  },
+  "calendar": {
+    "kind": "history",
+    "title": "Contributions by week",
+    "variant": "bars"
+  },
+  "logo-python": {
+    "kind": "logo",
+    "icon": "python"
+  },
+  "logo-javascript": {
+    "kind": "logo",
+    "icon": "javascript"
+  },
+  "logo-kotlin": {
+    "kind": "logo",
+    "icon": "kotlin"
+  },
+  "logo-pytorch": {
+    "kind": "logo",
+    "icon": "pytorch"
+  },
+  "logo-hackerrank": {
+    "kind": "logo",
+    "icon": "hackerrank"
+  },
+  "logo-github": {
+    "kind": "logo",
+    "icon": "github"
+  },
+  "study-37": {
+    "kind": "brand",
+    "label": "IIT Madras",
+    "title": "B.S. Data Science and Applications",
+    "detail": "Jul 2025 – 2029",
+    "asset": "iit",
+    "width": 174,
+    "plate": "#ffffff"
+  },
+  "study-38": {
+    "kind": "strip",
+    "label": "SIET",
+    "title": "B.E. Computer Science and Engineering",
+    "detail": "Sep 2025 – May 2029",
+    "variant": "feature"
+  },
+  "credential-40": {
+    "kind": "brand",
+    "label": "Oracle",
+    "title": "Oracle Cloud Infrastructure 2025",
+    "detail": "Issuer website",
+    "asset": "oracle",
+    "width": 191,
+    "plate": "#ffffff"
+  },
+  "credential-41": {
+    "kind": "brand",
+    "label": "HackerRank",
+    "title": "HackerRank 5-Star Gold, SQL",
+    "detail": "HackerRank profile",
+    "asset": "si-hackerrank",
+    "width": 172,
+    "plate": "#080808"
+  },
+  "credential-42": {
+    "kind": "brand",
+    "label": "Google",
+    "title": "Google Gemini Certified University Student",
+    "detail": "Issuer website",
+    "asset": "si-googlegemini",
+    "width": 164,
+    "plate": "#080808"
+  },
+  "credential-43": {
+    "kind": "brand",
+    "label": "AWS",
+    "title": "AWS AI/ML Certifications",
+    "detail": "Issuer website",
+    "asset": "aws",
+    "width": 176,
+    "plate": "#ffffff"
+  },
+  "credential-44": {
+    "kind": "strip",
+    "label": "McKinsey",
+    "title": "McKinsey Forward Program",
+    "detail": "Issuer website"
+  },
+  "december": {
+    "kind": "competition",
+    "event": "HackerRank Orchestrate",
+    "edition": "December 2026",
+    "rank": 7,
+    "entries": 4448,
+    "score": "84.9 / 100",
+    "award": "Gold · Top 1%"
+  },
+  "editions": {
+    "kind": "ranking",
+    "title": "Orchestrate  /  2026",
+    "results": [
+      [
+        "May",
+        384,
+        "Top 29%"
+      ],
+      [
+        "June",
+        73,
+        "Top 5%"
+      ],
+      [
+        "August",
+        162,
+        "Top 9%"
+      ],
+      [
+        "October",
+        890,
+        "Top 22%"
+      ],
+      [
+        "December",
+        7,
+        "Top 1%"
+      ]
+    ]
+  },
+  "heatmap": {
+    "kind": "heatmap"
+  }
+}

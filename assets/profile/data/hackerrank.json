@@ -1,0 +1,92 @@
+{
+  "badges": [
+    {
+      "medal": "Gold",
+      "name": "SQL",
+      "stars": 5,
+      "status": "final",
+      "url": "https://www.hackerrank.com/profile/nitishrg_8220ps1",
+      "username": "nitishrg_8220ps1"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "49b2f7f51fdd",
+      "name": "Java Basic",
+      "status": "final",
+      "url": "https://www.hackerrank.com/certificates/49b2f7f51fdd",
+      "username": "nitishrg_8220ps1"
+    },
+    {
+      "id": "a779c6829b4a",
+      "name": "SQL Basic",
+      "status": "final",
+      "url": "https://www.hackerrank.com/certificates/a779c6829b4a",
+      "username": "nitishrg_8220ps1"
+    },
+    {
+      "id": "b3b1523fcba0",
+      "name": "SQL Advanced",
+      "status": "final",
+      "url": "https://www.hackerrank.com/certificates/b3b1523fcba0",
+      "username": "nitishrg_8220ps1"
+    },
+    {
+      "id": "bfb1b1489b43",
+      "name": "SQL Intermediate",
+      "status": "final",
+      "url": "https://www.hackerrank.com/certificates/bfb1b1489b43",
+      "username": "nitishrg_8220ps1"
+    }
+  ],
+  "results": [
+    {
+      "band": "Top 29%",
+      "edition": "2026-05",
+      "rank": 384,
+      "status": "final",
+      "url": "https://www.hackerrank.com/profile/nitishrg_8220ps1",
+      "username": "nitishrg_8220ps1"
+    },
+    {
+      "band": "Top 5%",
+      "edition": "2026-06",
+      "medal": "Silver",
+      "rank": 73,
+      "status": "final",
+      "url": "https://www.hackerrank.com/profile/nitishrg_8220ps1",
+      "username": "nitishrg_8220ps1"
+    },
+    {
+      "band": "Top 9%",
+      "edition": "2026-08",
+      "medal": "Bronze",
+      "rank": 162,
+      "status": "final",
+      "url": "https://www.hackerrank.com/profile/nitishrg_8220ps1",
+      "username": "nitishrg_8220ps1"
+    },
+    {
+      "band": "Top 22%",
+      "edition": "2026-10",
+      "rank": 890,
+      "status": "final",
+      "url": "https://www.hackerrank.com/profile/nitishrg_8220ps1",
+      "username": "nitishrg_8220ps1"
+    },
+    {
+      "band": "Top 1%",
+      "edition": "2026-12",
+      "entries": 4448,
+      "medal": "Gold",
+      "rank": 7,
+      "score": 84.9,
+      "status": "final",
+      "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard",
+      "username": "nitishrg_8220ps1"
+    }
+  ],
+  "statistics": {},
+  "username": "nitishrg_8220ps1",
+  "version": 1
+}

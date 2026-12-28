@@ -1,0 +1,289 @@
+{
+  "auric": {
+    "alpha": true,
+    "bytes": 52986,
+    "credit": "Auric AI Labs",
+    "format": "png",
+    "frames": 1,
+    "path": "1fb73fea94082f8a10f970ae.png",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "1fb73fea94082f8a10f970aeda3af41b11d704d097a5312d63c0bbc0ad0a83fc",
+    "size": [
+      1092,
+      192
+    ],
+    "source": "https://static.wixstatic.com/media/556653_5416cc6a9d4b4586aeca75c9af38045f~mv2.png",
+    "transform": "Original bytes"
+  },
+  "aws": {
+    "alpha": null,
+    "bytes": 3743,
+    "credit": "AWS via Devicon",
+    "format": "svg",
+    "frames": 1,
+    "path": "5b4d8371d79a5c0d3a27ea4e.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "5b4d8371d79a5c0d3a27ea4e929f772e68d47f7d267496bf9211d5f60fcf8084",
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+    "transform": "Original bytes",
+    "viewBox": "0 0 128 128"
+  },
+  "codestreak": {
+    "alpha": false,
+    "bytes": 23795,
+    "credit": "CODESTREAK",
+    "format": "jpeg",
+    "frames": 1,
+    "path": "167f0e1a22dd4e69858cf476.jpeg",
+    "permissions": "Supplied for profile display. Keep artwork and attribution intact. No separate redistribution rights inferred.",
+    "sha256": "167f0e1a22dd4e69858cf4768d8b3a94e9a0b966b582bc96afdd4ce582a2bf12",
+    "size": [
+      640,
+      640
+    ],
+    "source": "supplied:79b0a6e1-ae01-4223-8965-fb4e28c171e4.jpg",
+    "transform": "Original bytes"
+  },
+  "event": {
+    "alpha": false,
+    "bytes": 4804711,
+    "credit": "HackerRank",
+    "format": "gif",
+    "frames": 48,
+    "path": "d99fd69a13daccdc6af7807a.gif",
+    "permissions": "Supplied for profile display. Keep artwork and attribution intact. No separate redistribution rights inferred.",
+    "sha256": "d99fd69a13daccdc6af7807a42d4f7c808486fcb6551dd23e2fbf6b4fc29d81d",
+    "size": [
+      720,
+      490
+    ],
+    "source": "supplied:hackerrank-orchestrate-december26.gif",
+    "transform": "Original bytes"
+  },
+  "event-still": {
+    "alpha": false,
+    "bytes": 121336,
+    "credit": "HackerRank",
+    "format": "png",
+    "frames": 1,
+    "path": "400f0871a00d0ae62478b41f.png",
+    "permissions": "Still for reduced motion as requested. Keep original animation available.",
+    "sha256": "400f0871a00d0ae62478b41fdc71d412ef6cd66316ea5a29821926bd6af5bda2",
+    "size": [
+      720,
+      490
+    ],
+    "source": "supplied:hackerrank-orchestrate-december26.gif",
+    "transform": "First displayed frame as lossless PNG"
+  },
+  "iit": {
+    "alpha": true,
+    "bytes": 246215,
+    "credit": "IIT Madras",
+    "format": "png",
+    "frames": 1,
+    "path": "42ce785c8b665f4bd96ef22a.png",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "42ce785c8b665f4bd96ef22a7e4558613bf958b9a1edaf92b3f8d257470519c8",
+    "size": [
+      1200,
+      1200
+    ],
+    "source": "https://study.iitm.ac.in/ds/assets/img/logo.png",
+    "transform": "Original bytes"
+  },
+  "medal": {
+    "alpha": true,
+    "bytes": 39949,
+    "credit": "HackerRank",
+    "format": "png",
+    "frames": 1,
+    "path": "018ace1fa22ed9c7d53218ec.png",
+    "permissions": "Supplied for profile display. Keep artwork and attribution intact. No separate redistribution rights inferred.",
+    "sha256": "018ace1fa22ed9c7d53218eca9de6771b10402c51b3c6ad09c0234472104c4cb",
+    "size": [
+      322,
+      504
+    ],
+    "source": "supplied:medal-gold-622dec771b.png",
+    "transform": "Original bytes"
+  },
+  "nanda": {
+    "alpha": null,
+    "bytes": 176357,
+    "credit": "Project NANDA",
+    "format": "svg",
+    "frames": 1,
+    "path": "a2dca098cf1ad7edeb5242ca.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "a2dca098cf1ad7edeb5242cad19debc36620e50282d9dc3adebdba418455d30a",
+    "source": "https://projectnanda.org/assets/nanda-favicon.svg",
+    "transform": "Original bytes",
+    "viewBox": "0 0 442 443"
+  },
+  "oracle": {
+    "alpha": null,
+    "bytes": 1244,
+    "credit": "Oracle via Devicon",
+    "format": "svg",
+    "frames": 1,
+    "path": "6afd3872d2ecb9a619fc1004.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "6afd3872d2ecb9a619fc10048b6a18bc3b948dfd7c97d1a694af26c6a7153cbf",
+    "source": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/oracle/oracle-original.svg",
+    "transform": "Original bytes",
+    "viewBox": "0 0 128 128"
+  },
+  "portrait": {
+    "alpha": true,
+    "bytes": 703652,
+    "credit": "Nitish R G",
+    "format": "webp",
+    "frames": 1,
+    "path": "464e3b9838a7eb3100917e86.webp",
+    "permissions": "Personal profile only. Preserve facial features and visible pixels.",
+    "sha256": "464e3b9838a7eb3100917e86eec1bdc5fdd9196a84e5bde7f48636ed85f7a10e",
+    "size": [
+      1254,
+      1254
+    ],
+    "source": "supplied:Firefly (2).png",
+    "transform": "Lossless WebP, XMP omitted. All alpha and visible RGBA samples verified equal."
+  },
+  "screen": {
+    "alpha": true,
+    "bytes": 329030,
+    "credit": "ScreenSaathi / Nitish R G",
+    "format": "png",
+    "frames": 1,
+    "path": "aef535b4f976dd1f8fff7172.png",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "aef535b4f976dd1f8fff7172aabd70fd11177fed68d5dbd745a6551d34484646",
+    "size": [
+      592,
+      1311
+    ],
+    "source": "https://raw.githubusercontent.com/NITISH-R-G/ScreenSaathi/257580892ecbb4eb352edfeacd6631e06027ab1f/site/assets/target-highlighting.png",
+    "transform": "Original bytes"
+  },
+  "si-amd": {
+    "alpha": null,
+    "bytes": 582,
+    "credit": "amd via Simple Icons",
+    "format": "svg",
+    "frames": 1,
+    "path": "7f331fc622a549ee61f0c228.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "7f331fc622a549ee61f0c2288102738e6998842a626516a331da898055e0251f",
+    "source": "https://cdn.simpleicons.org/amd",
+    "transform": "Original bytes",
+    "viewBox": "0 0 24 24"
+  },
+  "si-googlegemini": {
+    "alpha": null,
+    "bytes": 416,
+    "credit": "googlegemini via Simple Icons",
+    "format": "svg",
+    "frames": 1,
+    "path": "404eba6940a54e63d40edcce.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "404eba6940a54e63d40edcce2d2e7cb2b3dbfec765e7a1d523662b6f4e0d6747",
+    "source": "https://cdn.simpleicons.org/googlegemini",
+    "transform": "Original bytes",
+    "viewBox": "0 0 24 24"
+  },
+  "si-hackerrank": {
+    "alpha": null,
+    "bytes": 510,
+    "credit": "hackerrank via Simple Icons",
+    "format": "svg",
+    "frames": 1,
+    "path": "42573976227ba430b1d0e113.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "42573976227ba430b1d0e11394dc30b2335c070dc8bb5a44afd84a8548986bd5",
+    "source": "https://cdn.simpleicons.org/hackerrank",
+    "transform": "Original bytes",
+    "viewBox": "0 0 24 24"
+  },
+  "si-huggingface": {
+    "alpha": null,
+    "bytes": 3042,
+    "credit": "huggingface via Simple Icons",
+    "format": "svg",
+    "frames": 1,
+    "path": "c167703fa2fb404f1de9bbbd.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "c167703fa2fb404f1de9bbbd38b6ac6c4c01dbeae49e7783521333ba03ab706a",
+    "source": "https://cdn.simpleicons.org/huggingface",
+    "transform": "Original bytes",
+    "viewBox": "0 0 24 24"
+  },
+  "si-infosys": {
+    "alpha": null,
+    "bytes": 2773,
+    "credit": "infosys via Simple Icons",
+    "format": "svg",
+    "frames": 1,
+    "path": "fff0bacf01936f37c340e8c4.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "fff0bacf01936f37c340e8c4d454e57e0b36b2132f9ac4858cad270153d51c33",
+    "source": "https://cdn.simpleicons.org/infosys",
+    "transform": "Original bytes",
+    "viewBox": "0 0 24 24"
+  },
+  "si-meta": {
+    "alpha": null,
+    "bytes": 1339,
+    "credit": "meta via Simple Icons",
+    "format": "svg",
+    "frames": 1,
+    "path": "18e15e0cd6ef858aa8b054db.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "18e15e0cd6ef858aa8b054db472f83870e5e2ef15f9b19554480c89c93c264e1",
+    "source": "https://cdn.simpleicons.org/meta",
+    "transform": "Original bytes",
+    "viewBox": "0 0 24 24"
+  },
+  "si-nvidia": {
+    "alpha": null,
+    "bytes": 896,
+    "credit": "nvidia via Simple Icons",
+    "format": "svg",
+    "frames": 1,
+    "path": "db04aa87719392f22aa280fa.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "db04aa87719392f22aa280fa0c9086d70d9e805024749747676fea820f7b00b4",
+    "source": "https://cdn.simpleicons.org/nvidia",
+    "transform": "Original bytes",
+    "viewBox": "0 0 24 24"
+  },
+  "si-pytorch": {
+    "alpha": null,
+    "bytes": 466,
+    "credit": "pytorch via Simple Icons",
+    "format": "svg",
+    "frames": 1,
+    "path": "aaa16ace4553ae5eece75d9e.svg",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "aaa16ace4553ae5eece75d9e2e0b4cb7fce1f340424631db5f9cd08fe6fa6ed2",
+    "source": "https://cdn.simpleicons.org/pytorch",
+    "transform": "Original bytes",
+    "viewBox": "0 0 24 24"
+  },
+  "voice": {
+    "alpha": true,
+    "bytes": 247710,
+    "credit": "ScreenSaathi / Nitish R G",
+    "format": "png",
+    "frames": 1,
+    "path": "144d56a9d4cd491a0d7274d1.png",
+    "permissions": "Display with source credit. Retain original marks. Trademark rights stay with respective owners. Review rights before reuse.",
+    "sha256": "144d56a9d4cd491a0d7274d18ebe9f60a97475b62922e468c3a292c543d42eb6",
+    "size": [
+      592,
+      1311
+    ],
+    "source": "https://raw.githubusercontent.com/NITISH-R-G/ScreenSaathi/257580892ecbb4eb352edfeacd6631e06027ab1f/site/assets/voice-interaction.png",
+    "transform": "Original bytes"
+  }
+}

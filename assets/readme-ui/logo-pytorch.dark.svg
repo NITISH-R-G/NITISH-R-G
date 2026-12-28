@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960" role="img" aria-labelledby="t d"><title id="t">PyTorch</title><desc id="d">PyTorch</desc><style>@media (prefers-reduced-motion: no-preference){.move{animation:var(--motion)}@keyframes lift{from{opacity:.25;transform:translateY(19px)}}
+        @keyframes fade{from{opacity:.2}}
+        @keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+        @keyframes grow{from{transform:scaleY(.03)}}
+        @keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+        @keyframes drift{from{transform:translateX(-210px);opacity:.2}}
+        @keyframes focus{from{transform:translateY(18px);opacity:.45}}}</style><g clip-path="url(#frame)"><defs><clipPath id="frame"><rect width="960" height="960" rx="214"/></clipPath><radialGradient id="light"><stop stop-color="#ffffff" stop-opacity=".42"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs><rect x="0" y="0" width="960" height="960" fill="#080808"/><g class="move" style="--motion:lift 1.15s cubic-bezier(.18,.8,.2,1) 0.000s 1 both"><g transform="translate(204 204) scale(23)"><path d="M12.005 0L4.952 7.053a9.865 9.865 0 000 14.022 9.866 9.866 0 0014.022 0c3.984-3.9 3.986-10.205.085-14.023l-1.744 1.743c2.904 2.905 2.904 7.634 0 10.538s-7.634 2.904-10.538 0-2.904-7.634 0-10.538l4.647-4.646.582-.665zm3.568 3.899a1.327 1.327 0 00-1.327 1.327 1.327 1.327 0 001.327 1.328A1.327 1.327 0 0016.9 5.226 1.327 1.327 0 0015.573 3.9z" fill="#ffffff"/></g></g></g></svg>

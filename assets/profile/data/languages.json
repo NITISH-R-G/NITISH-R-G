@@ -1,0 +1,38 @@
+{
+ "scope": "public, non-fork repositories owned by the account",
+ "repositories": 52,
+ "totalBytes": 27113620,
+ "top": [
+  {
+   "name": "Python",
+   "bytes": 7969140,
+   "share": 29
+  },
+  {
+   "name": "JavaScript",
+   "bytes": 7709756,
+   "share": 28
+  },
+  {
+   "name": "TypeScript",
+   "bytes": 6542042,
+   "share": 24
+  },
+  {
+   "name": "Dart",
+   "bytes": 1397895,
+   "share": 5
+  },
+  {
+   "name": "Jupyter Notebook",
+   "bytes": 829954,
+   "share": 3
+  },
+  {
+   "name": "Kotlin",
+   "bytes": 669359,
+   "share": 2
+  }
+ ],
+ "fetchedAt": "2026-12-28T08:38:01+00:00"
+}
