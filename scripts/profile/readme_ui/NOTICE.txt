@@ -1,0 +1,14 @@
+readme-ui
+Copyright (c) 2026 readme-ui contributors. Licensed under the MIT License (see LICENSE).
+
+Third-party material
+--------------------
+
+Montserrat (Italic weights: Light, Regular, Medium, SemiBold, Black)
+  Files: readme_ui/fonts/montserrat/*.ttf and OFL.txt (unmodified)
+  Copyright 2024 The Montserrat.Git Project Authors (https://github.com/JulietaUla/Montserrat.git)
+  Licence: SIL Open Font License, Version 1.1 (full text in readme_ui/fonts/montserrat/OFL.txt)
+
+  The font files are included unmodified. Glyph outlines produced by readme-ui are drawings derived from the font;
+  they are not copies of the font software. The Reserved Font Name clause of the licence applies to modified
+  versions only, and no modified version is distributed here.

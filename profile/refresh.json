@@ -1,0 +1,14 @@
+{
+  "login": "NITISH-R-G",
+  "iitStart": "2025-07",
+  "iitEndYear": "2029",
+  "projects": ["ScreenSaathi", "Campaign-Intelligence-Agent", "ev-grid-oracle", "svg-ambiguity-bench", "Multi-Modal-Evidence-Review", "support-resolution-engine", "Portfolio"],
+  "periods": {
+    "auric": ["2026-09","2027-01"],
+    "code": ["2025-11",null],
+    "crew": ["2026-11",null],
+    "creator": ["2026-09",null],
+    "gdin": ["2026-03",null],
+    "siet": ["2025-09","2029-05"]
+  }
+}

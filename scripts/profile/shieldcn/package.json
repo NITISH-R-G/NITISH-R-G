@@ -1,0 +1,21 @@
+{
+  "name": "profile-shieldcn-render",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local shieldcn-compatible renderer (vendored MIT modules) with Montserrat Italic outlines for the GitHub profile README.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "lru-cache": "^11.5.1",
+    "react": "^19.2.0",
+    "satori": "^0.26.0",
+    "svgo": "^4.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
