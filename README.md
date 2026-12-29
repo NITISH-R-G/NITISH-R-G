@@ -614,12 +614,12 @@ Memberships, not jobs (from LinkedIn): NVIDIA 6G Developer Program, from March 2
 <div align="center">
 
 <p align="center">
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-ui/calendar.still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme-ui/calendar.dark.svg"><img src="assets/readme-ui/calendar.light.svg" width="960" alt="Weekly contributions from GitHub, oldest first. Updated 2026-12-28 08:56 UTC."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-ui/calendar.still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme-ui/calendar.dark.svg"><img src="assets/readme-ui/calendar.light.svg" width="960" alt="Weekly contributions from GitHub, oldest first. Updated 2026-12-29 13:38 UTC."></picture>
 </p>
 
 </div>
 
-<sub>GitHub GraphQL recorded 5,399 contributions in the 12 months through 2026-12-28. 219 restricted contributions reported by GitHub.</sub>
+<sub>GitHub GraphQL recorded 5,410 contributions in the 12 months through 2026-12-29. 224 restricted contributions reported by GitHub.</sub>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/views/user/NITISH-R-G.svg?label=badge+loads&amp;mode=dark"><img src="https://shieldcn.dev/views/user/NITISH-R-G.svg?label=badge+loads&amp;mode=light" alt="Badge loads of this profile, counted by shieldcn each time the image is requested. Not unique visitors."></picture>
@@ -627,7 +627,7 @@ Memberships, not jobs (from LinkedIn): NVIDIA 6G Developer Program, from March 2
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/user-stars/NITISH-R-G.svg?mode=dark"><img src="https://shieldcn.dev/github/user-stars/NITISH-R-G.svg?mode=light" alt="Stars across public repositories"></picture>
 </p>
 
-Streak at capture · 256 days / Longest in this window · 256 days. Views count badge loads. GitHub may cache live counts.
+Streak at capture · 257 days / Longest in this window · 257 days. Views count badge loads. GitHub may cache live counts.
 
 <details>
 <summary>Daily heatmap, 3D skyline and commit history</summary>
@@ -636,7 +636,7 @@ Streak at capture · 256 days / Longest in this window · 256 days. Views count 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-ui/heatmap.still.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme-ui/heatmap.dark.svg"><img src="assets/readme-ui/heatmap.light.svg" width="960" alt="Daily contributions by week, Sunday first. Higher contrast indicates more activity."></picture>
 </p>
 
-6 on 2026-12-28 · 9 this week · 173 this month · 2,862 lifetime commit contributions · 2,212 commits by me on default branches of public originals
+6 on 2026-12-29 · 20 this week · 184 this month · 2,867 lifetime commit contributions · 2,216 commits by me on default branches of public originals
 
 Each column is a week and each block is a day, from GitHub&#x27;s contribution calendar for the last 12 months. Block height grows with the square root of that day&#x27;s count.
 
@@ -9168,20 +9168,6 @@ vertex 52 3 1
 vertex 51 3 1
 endloop
 endfacet
-facet normal 1 0 0
-outer loop
-vertex 52 2 0
-vertex 52 3 0
-vertex 52 3 1
-endloop
-endfacet
-facet normal 1 0 0
-outer loop
-vertex 52 2 0
-vertex 52 3 1
-vertex 52 2 1
-endloop
-endfacet
 facet normal 0 0 1
 outer loop
 vertex 51 3 1
@@ -9352,44 +9338,114 @@ endloop
 endfacet
 facet normal 0 0 1
 outer loop
-vertex 52 1 1
-vertex 53 1 1
-vertex 53 2 1
+vertex 52 1 2
+vertex 53 1 2
+vertex 53 2 2
 endloop
 endfacet
 facet normal 0 0 1
 outer loop
+vertex 52 1 2
+vertex 53 2 2
+vertex 52 2 2
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 53 1 0
+vertex 53 2 0
+vertex 53 2 2
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 53 1 0
+vertex 53 2 2
+vertex 53 1 2
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 52 2 1
 vertex 52 1 1
-vertex 53 2 1
+vertex 52 1 2
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
 vertex 52 2 1
+vertex 52 1 2
+vertex 52 2 2
 endloop
 endfacet
-facet normal 1 0 0
+facet normal 0 1 0
 outer loop
-vertex 53 1 0
-vertex 53 2 0
+vertex 52 2 1
+vertex 53 2 2
 vertex 53 2 1
 endloop
 endfacet
-facet normal 1 0 0
+facet normal 0 1 0
 outer loop
-vertex 53 1 0
-vertex 53 2 1
+vertex 52 2 1
+vertex 52 2 2
+vertex 53 2 2
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
 vertex 53 1 1
+vertex 52 1 2
+vertex 52 1 1
 endloop
 endfacet
-facet normal 0 1 0
+facet normal 0 -1 0
 outer loop
-vertex 52 2 0
-vertex 53 2 1
-vertex 53 2 0
+vertex 53 1 1
+vertex 53 1 2
+vertex 52 1 2
 endloop
 endfacet
-facet normal 0 1 0
+facet normal 0 0 1
 outer loop
-vertex 52 2 0
 vertex 52 2 1
 vertex 53 2 1
+vertex 53 3 1
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 52 2 1
+vertex 53 3 1
+vertex 52 3 1
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 53 2 0
+vertex 53 3 0
+vertex 53 3 1
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 53 2 0
+vertex 53 3 1
+vertex 53 2 1
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 52 3 0
+vertex 53 3 1
+vertex 53 3 0
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 52 3 0
+vertex 52 3 1
+vertex 53 3 1
 endloop
 endfacet
 endsolid activity-skyline
@@ -9412,13 +9468,13 @@ endsolid activity-skyline
 <details>
 <summary>Public repositories and engineering activity</summary>
 
-74 public repositories · 93 stars · 6 forks · 8 releases · 136 followers · 1008 following
+74 public repositories · 94 stars · 6 forks · 8 releases · 136 followers · 1008 following
 
-Public pull requests · 2243 authored, 576 merged, 1240 open. 12 merged outside my account. Public issues · 19 authored, 3 closed.
+Public pull requests · 2244 authored, 577 merged, 1240 open. 12 merged outside my account. Public issues · 19 authored, 3 closed.
 
-Most active by my default-branch commits over 30 days · Portfolio (31) · PalmPlay (29) · FACE-EMOTION-DETECTION (28)
+Most active by my default-branch commits over 30 days · Portfolio (31) · FACE-EMOTION-DETECTION (29) · PalmPlay (29)
 
-Latest pushes · ev-grid-oracle (2026-12-28) · FUTURE\_DS\_02 (2026-12-28) · FUTURE\_DS\_03 (2026-12-28)
+Latest pushes · ev-grid-oracle (2026-12-29) · FACE-EMOTION-DETECTION (2026-12-29) · FUTURE\_DS\_01 (2026-12-29)
 
 Newest original repositories · campaign-intelligence-agent (2026-12-14) · email-triage-agent (2026-12-06) · NameSinger (2026-11-11)
 
@@ -9431,7 +9487,7 @@ ScreenSaathi · Public · Last push 2026-08-15 · 5 open issues · MIT · Releas
 
 Campaign-Intelligence-Agent · Public · Last push 2026-12-15 · 8 open issues · Apache-2.0 · Release 2026-12-14
 
-ev-grid-oracle · Public · Last push 2026-12-28 · 0 open issues
+ev-grid-oracle · Public · Last push 2026-12-29 · 0 open issues
 
 svg-ambiguity-bench · Public · Last push 2026-07-31 · 0 open issues · MIT · Release 2026-07-29
 
@@ -9467,7 +9523,7 @@ Portfolio · Public · Last push 2026-12-03 · 0 open issues
 <a id="languages"></a>
 
 <p align="left">
-<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/readme-ui/languages.still.dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-ui/languages.still.light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme-ui/languages.dark.svg"><img alt="Languages by share: Python 29%; JavaScript 28%; TypeScript 24%; Dart 5%; Jupyter Notebook 3%; Kotlin 2%." src="assets/readme-ui/languages.light.svg" width="360"></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/readme-ui/languages.still.dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-ui/languages.still.light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme-ui/languages.dark.svg"><img alt="Languages by share: Python 30%; JavaScript 28%; TypeScript 24%; Dart 5%; Jupyter Notebook 3%; Kotlin 2%." src="assets/readme-ui/languages.light.svg" width="360"></picture>
 </p>
 
 Top six languages by bytes across my public, non-fork repositories.

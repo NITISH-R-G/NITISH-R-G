@@ -1,21 +1,21 @@
 {
  "scope": "public, non-fork repositories owned by the account",
  "repositories": 52,
- "totalBytes": 27113620,
+ "totalBytes": 27504256,
  "top": [
   {
    "name": "Python",
-   "bytes": 7969140,
-   "share": 29
+   "bytes": 8346594,
+   "share": 30
   },
   {
    "name": "JavaScript",
-   "bytes": 7709756,
+   "bytes": 7718627,
    "share": 28
   },
   {
    "name": "TypeScript",
-   "bytes": 6542042,
+   "bytes": 6546353,
    "share": 24
   },
   {
@@ -34,5 +34,5 @@
    "share": 2
   }
  ],
- "fetchedAt": "2026-12-28T08:56:49+00:00"
+ "fetchedAt": "2026-12-29T13:38:44+00:00"
 }

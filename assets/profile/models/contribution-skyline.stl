@@ -8525,20 +8525,6 @@ vertex 52 3 1
 vertex 51 3 1
 endloop
 endfacet
-facet normal 1 0 0
-outer loop
-vertex 52 2 0
-vertex 52 3 0
-vertex 52 3 1
-endloop
-endfacet
-facet normal 1 0 0
-outer loop
-vertex 52 2 0
-vertex 52 3 1
-vertex 52 2 1
-endloop
-endfacet
 facet normal 0 0 1
 outer loop
 vertex 51 3 1
@@ -8709,44 +8695,114 @@ endloop
 endfacet
 facet normal 0 0 1
 outer loop
-vertex 52 1 1
-vertex 53 1 1
-vertex 53 2 1
+vertex 52 1 2
+vertex 53 1 2
+vertex 53 2 2
 endloop
 endfacet
 facet normal 0 0 1
 outer loop
+vertex 52 1 2
+vertex 53 2 2
+vertex 52 2 2
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 53 1 0
+vertex 53 2 0
+vertex 53 2 2
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 53 1 0
+vertex 53 2 2
+vertex 53 1 2
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 52 2 1
 vertex 52 1 1
-vertex 53 2 1
+vertex 52 1 2
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
 vertex 52 2 1
+vertex 52 1 2
+vertex 52 2 2
 endloop
 endfacet
-facet normal 1 0 0
+facet normal 0 1 0
 outer loop
-vertex 53 1 0
-vertex 53 2 0
+vertex 52 2 1
+vertex 53 2 2
 vertex 53 2 1
 endloop
 endfacet
-facet normal 1 0 0
+facet normal 0 1 0
 outer loop
-vertex 53 1 0
-vertex 53 2 1
+vertex 52 2 1
+vertex 52 2 2
+vertex 53 2 2
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
 vertex 53 1 1
+vertex 52 1 2
+vertex 52 1 1
 endloop
 endfacet
-facet normal 0 1 0
+facet normal 0 -1 0
 outer loop
-vertex 52 2 0
-vertex 53 2 1
-vertex 53 2 0
+vertex 53 1 1
+vertex 53 1 2
+vertex 52 1 2
 endloop
 endfacet
-facet normal 0 1 0
+facet normal 0 0 1
 outer loop
-vertex 52 2 0
 vertex 52 2 1
 vertex 53 2 1
+vertex 53 3 1
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 52 2 1
+vertex 53 3 1
+vertex 52 3 1
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 53 2 0
+vertex 53 3 0
+vertex 53 3 1
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 53 2 0
+vertex 53 3 1
+vertex 53 2 1
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 52 3 0
+vertex 53 3 1
+vertex 53 3 0
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 52 3 0
+vertex 52 3 1
+vertex 53 3 1
 endloop
 endfacet
 endsolid contribution-skyline
